@@ -1,0 +1,6 @@
+{
+  "name": "Job Skill Decoder",
+  "description": "AI-powered career readiness platform that decodes job descriptions, identifies skill gaps, builds personalized learning roadmaps, and runs adaptive mock tests and AI interviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
